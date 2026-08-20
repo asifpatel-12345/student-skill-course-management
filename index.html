@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Skill & Course Management</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+    if (localStorage.getItem("loggedIn") !== "true") {
+        window.location.href = "login.html";
+    }
+</script>
+</head>
+
+<body>
+
+    <header>
+        <h1>🎓 Student Skill & Course Management</h1>
+
+    <nav>
+    <a href="./index.html">Dashboard</a>
+    <a href="./courses.html">Courses</a>
+    <a href="./skills.html">Skills</a>
+    <a href="./progress.html">Progress</a>
+    <a href="./profile.html">Profile</a>
+
+    <a href="#" onclick="logoutUser()">Logout</a>
+
+    <button id="themeToggle" onclick="toggleTheme()">🌙 Dark Mode</button>
+</nav>
+    </header>
+
+    <main class="dashboard">
+
+        <div class="welcome">
+            <h2>Welcome, <span id="dashboardName">Student</span> 👋</h2>
+            <p>Manage your courses, skills and learning progress in one place.</p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>📚 Courses</h3>
+                <p id="courseCount">0</p>
+                <span>Enrolled Courses</span>
+            </div>
+
+            <div class="card">
+                <h3>🛠️ Skills</h3>
+                <p id="skillCount">0</p>
+                <span>My Skills</span>
+            </div>
+
+            <div class="card">
+                <h3>📊 Progress</h3>
+                <p id="progressValue">0%</p>
+                <span>Learning Progress</span>
+            </div>
+
+        </div>
+
+        <div class="quick-actions">
+
+    <h2>⚡ Quick Actions</h2>
+
+    <div class="action-buttons">
+
+        <a href="courses.html" class="action-btn">
+            📚
+            <span>Manage Courses</span>
+        </a>
+
+        <a href="skills.html" class="action-btn">
+            🛠️
+            <span>Manage Skills</span>
+        </a>
+
+        <a href="progress.html" class="action-btn">
+            📊
+            <span>View Progress</span>
+        </a>
+
+        <a href="profile.html" class="action-btn">
+            👤
+            <span>My Profile</span>
+        </a>
+
+    </div>
+
+</div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

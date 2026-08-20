@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress - Student Skill Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🎓 Student Skill & Course Management</h1>
+
+    <nav>
+        <a href="./index.html">Dashboard</a>
+        <a href="./courses.html">Courses</a>
+        <a href="./skills.html">Skills</a>
+        <a href="./progress.html">Progress</a>
+        <a href="./profile.html">Profile</a>
+
+        <button id="themeToggle" onclick="toggleTheme()">🌙 Dark Mode</button>
+    </nav>
+</header>
+
+<main class="dashboard">
+
+    <div class="welcome">
+        <h2>📊 Learning Progress</h2>
+        <p>Track your overall learning journey and course progress.</p>
+    </div>
+
+    <div class="progress-summary">
+
+        <div class="progress-stat">
+            <h3>📚 Total Courses</h3>
+            <p id="totalCourses">0</p>
+        </div>
+
+        <div class="progress-stat">
+            <h3>✅ Completed</h3>
+            <p id="completedCourses">0</p>
+        </div>
+
+        <div class="progress-stat">
+            <h3>⏳ In Progress</h3>
+            <p id="inProgressCourses">0</p>
+        </div>
+
+        <div class="progress-stat">
+            <h3>📈 Average Progress</h3>
+            <p id="averageProgress">0%</p>
+        </div>
+
+    </div>
+
+    <div class="course-progress-section">
+
+        <h2>📚 Course Progress</h2>
+
+        <div id="progressCourseList"></div>
+
+    </div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>

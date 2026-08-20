@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills - Student Skill Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🎓 Student Skill & Course Management</h1>
+
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="courses.html">Courses</a>
+        <a href="skills.html">Skills</a>
+        <a href="./profile.html">Profile</a>
+
+        <button id="themeToggle" onclick="toggleTheme()">🌙 Dark Mode</button>
+    </nav>
+</header>
+
+<main class="dashboard">
+
+    <div class="welcome">
+        <h2>🛠️ My Skills</h2>
+        <p>Add and manage your technical skills.</p>
+    </div>
+
+    <div class="add-skill">
+
+        <h2>➕ Add New Skill</h2>
+
+        <input
+            type="text"
+            id="skillName"
+            placeholder="Skill Name"
+        >
+
+        <select id="skillLevel">
+            <option value="">Select Skill Level</option>
+            <option value="Beginner">Beginner</option>
+            <option value="Intermediate">Intermediate</option>
+            <option value="Advanced">Advanced</option>
+        </select>
+
+        <button onclick="addSkill()">Add Skill</button>
+
+    </div>
+
+    <div class="search-box">
+    <input
+        type="text"
+        id="skillSearch"
+        placeholder="🔎 Search skill..."
+        onkeyup="searchSkills()">
+</div>
+
+    <div id="skillList"></div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>

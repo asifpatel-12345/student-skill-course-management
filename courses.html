@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - Student Skill Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🎓 Student Skill & Course Management</h1>
+
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="courses.html">Courses</a>
+        <a href="skills.html">Skills</a>
+        <a href="./profile.html">Profile</a>
+
+        <button id="themeToggle" onclick="toggleTheme()">🌙 Dark Mode</button>
+    </nav>
+</header>
+
+<main class="dashboard">
+
+    <div class="welcome">
+        <h2>📚 My Courses</h2>
+        <p>Manage your enrolled courses and learning journey.</p>
+    </div>
+
+    <div class="search-box">
+    <input
+        type="text"
+        id="courseSearch"
+        placeholder="🔎 Search course..."
+        onkeyup="searchCourses()">
+</div>
+
+    <div class="add-course">
+    <h2>➕ Add New Course</h2>
+
+    <input type="text" id="courseName" placeholder="Course Name">
+
+    <input type="text" id="courseDescription" placeholder="Course Description">
+
+    <input type="number" id="courseProgress" placeholder="Progress %" min="0" max="100">
+
+    <button onclick="addCourse()">Add Course</button>
+</div>
+
+    <div class="course-container">
+
+        <div class="course-card">
+            <h3>💻 Web Development</h3>
+            <p>Learn HTML, CSS and JavaScript.</p>
+
+            <div class="progress" style="width: 70%;"></div>
+
+            <span>70% Completed</span>
+        </div>
+
+        <div class="course-card">
+            <h3>🐍 Python Programming</h3>
+            <p>Learn Python programming from basics.</p>
+
+            <div class="progress" style="width: 45%;"></div>
+
+            <span>45% Completed</span>
+        </div>
+
+        <div class="course-card">
+            <h3>🗄️ Database Management</h3>
+            <p>Learn database concepts and SQL.</p>
+
+            <div class="progress-bar">
+                <div class="progress" style="width: 30%;"></div>
+            </div>
+
+            <span>30% Completed</span>
+        </div>
+
+    </div>
+
+    <div id="courseList"></div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🎓 Student Skill & Course Management</h1>
+
+    <nav>
+        <a href="./index.html">Dashboard</a>
+        <a href="./courses.html">Courses</a>
+        <a href="./skills.html">Skills</a>
+        <a href="./progress.html">Progress</a>
+        <a href="./profile.html">Profile</a>
+
+        <button id="themeToggle" onclick="toggleTheme()">🌙 Dark Mode</button>
+    </nav>
+</header>
+
+<main class="dashboard">
+
+    <div class="welcome">
+        <h2>👤 Student Profile</h2>
+        <p>Manage your personal and academic information.</p>
+    </div>
+
+    <div class="profile-container">
+
+        <div class="profile-header">
+            <div class="profile-avatar">
+                👤
+            </div>
+
+            <div>
+                <h2 id="displayName">Student Name</h2>
+                <p id="displayEmail">student@example.com</p>
+            </div>
+        </div>
+
+        <div class="profile-form">
+
+            <div class="form-group">
+                <label>Full Name</label>
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter your name">
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input
+                    type="email"
+                    id="studentEmail"
+                    placeholder="Enter your email">
+            </div>
+
+            <div class="form-group">
+                <label>College</label>
+                <input
+                    type="text"
+                    id="studentCollege"
+                    placeholder="Enter college name">
+            </div>
+
+            <div class="form-group">
+                <label>Course / Branch</label>
+                <input
+                    type="text"
+                    id="studentBranch"
+                    placeholder="Example: BCS">
+            </div>
+
+            <div class="form-group">
+                <label>Year</label>
+
+                <select id="studentYear">
+                    <option value="">Select Year</option>
+                    <option value="First Year">First Year</option>
+                    <option value="Second Year">Second Year</option>
+                    <option value="Third Year">Third Year</option>
+                    <option value="Fourth Year">Fourth Year</option>
+                </select>
+            </div>
+
+            <button onclick="saveProfile()">
+                💾 Save Profile
+            </button>
+
+        </div>
+
+    </div>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
